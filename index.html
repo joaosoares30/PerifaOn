@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voz da Quebrada — seminários sobre periferia</title>
+  <meta name="description" content="Acervo dos seminários da turma sobre periferia: resumos, apresentadores, fotos e vídeos." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Permanent+Marker&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page-wrapper">
+    <header class="site-header container">
+      <a href="#" id="logo-reset" class="brand">Voz da <span>Quebrada</span></a>
+      <span id="records-count" class="records-count">0 trabalhos</span>
+    </header>
+
+    <section class="hero container">
+      <div class="hero-content">
+        <p class="eyebrow">Acervo da turma · Tema: periferia</p>
+        <h1 class="hero-title">
+          Periferia não é <span class="strike">margem</span>.<br />
+          É <em>centro</em> de muita história.
+        </h1>
+        <p class="hero-subtitle">
+          Os seminários dos nossos colegas sobre território, cultura, saúde mental e direito à cidade — resumos, apresentadores, fotos e vídeos num só lugar.
+        </p>
+        <a href="#acervo" class="hero-cta">Ver os trabalhos ↓</a>
+      </div>
+
+      <div class="hero-media" aria-hidden="true">
+        <div class="poster">
+          <p class="poster-tag">lambe-lambe</p>
+          <p class="poster-big">QUEM<br />VIVE,<br /><em>CONTA.</em></p>
+          <p class="poster-small">Pesquisa feita de dentro, com respeito e com dados.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Quebrada</span><span>Sarau</span><span>Laje</span><span>Território</span><span>Beco</span><span>Rolê</span><span>Comunidade</span><span>Resistência</span>
+        <span>Quebrada</span><span>Sarau</span><span>Laje</span><span>Território</span><span>Beco</span><span>Rolê</span><span>Comunidade</span><span>Resistência</span>
+      </div>
+    </div>
+
+    <section class="catalog-section" id="acervo">
+      <div class="container catalog-inner">
+        <div class="catalog-toolbar">
+          <h2 class="section-title">Os trabalhos</h2>
+          <input
+            type="search"
+            id="search-input"
+            class="search-input"
+            placeholder="Buscar por tema, disciplina ou nome…"
+            autocomplete="off"
+            aria-label="Buscar seminários"
+          />
+        </div>
+
+        <div id="filters" class="filters" role="group" aria-label="Filtrar por disciplina"></div>
+
+        <div id="seminars-grid" class="seminars-grid"></div>
+        <p id="empty-state" class="empty-state hidden">Nada encontrado por aqui. Tenta outra palavra.</p>
+      </div>
+    </section>
+
+    <footer class="site-footer container">
+      <p>Feito pela turma, para a turma. Dê o crédito a quem apresentou.</p>
+    </footer>
+  </main>
+
+  <div id="detail-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <button id="modal-close" class="modal-close" aria-label="Fechar detalhes">✕</button>
+      <div id="modal-image" class="modal-image"></div>
+      <div class="modal-body">
+        <p id="modal-meta" class="eyebrow"></p>
+        <h2 id="modal-title" class="modal-title"></h2>
+        <p id="modal-authors" class="modal-authors"></p>
+        <div class="modal-divider"></div>
+        <p id="modal-summary" class="modal-summary"></p>
+        <div id="modal-topics" class="modal-topics"></div>
+        <a id="modal-video" class="video-btn hidden" href="#" target="_blank" rel="noopener">▶ Assistir ao vídeo</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
